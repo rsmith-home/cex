@@ -1,8 +1,6 @@
 659556098605   # PC Age of Empires, Gold Edition
 659556517670   # PC Age Of Empires, Collector's Edition 
-659556137977   # PC Age Of Empires II, The Age Of Kings
 659556460686   # PC Age Of Empires II, The Conquerors
-659556912222   # PC Age Of Empires II - Gold Edition (SN)
 882224043304   # PC Age Of Empires 3
 882224925723   # PC Age of Empires III - Complete Coll.
 5030930019907  # PC Alpha Centauri
@@ -17,12 +15,8 @@
 5032921003636  # PC Commandos: Behind Enemy Lines
 5032921013659  # PC Commandos 2
 5032921019675  # PC Commandos 3: Destination Berlin
-4005209056618  # PC Warhammer 40K - Dawn of War 
-4005209086585  # PC Warhammer 40K - Dawn of War Anthology
 4005209081962  # PC Dawn Of War - Dark Crusade
 4005209104647  # PC Dawn Of War Soulstorm
-4005209069267  # PC Dawn of War - Winter Assault
-3348542129658  # PC Diablo 2 - Lord of Destruction Expansion
 5030917024146  # PC Doom Collector's Edition
 5030917024399  # PC Doom 3
 5030930020927  # PC Dungeon Keeper 2
@@ -42,8 +36,6 @@
 5030917022296  # PC Return to Castle Wolfenstein: Extended
 5016488115612  # PC Rome Total War Anthology
 4014092002428  # PC Settlers IV 
-3307210229021  # PC Settlers 2 - 10th Anniversary Edition
-5030930025496  # PC Sim City 3000 UK Edition
 5017783556803  # PC Star Trek Voyager: Elite Force
 5030930010591  # PC Theme Hospital
 5030917023309  # PC Vampire the Masquerade - Bloodlines
