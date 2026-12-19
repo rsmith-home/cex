@@ -24,7 +24,6 @@
 083717150053AB  # SNES Axelay, w/ Manual, Boxed
 5026102018069AB  # SNES Claymates, w/ Manual, Boxed
 045496830489AB  # SNES Donkey Kong Country 2, w/ Manual, Boxed
-045496830557AB  # SNES Donkey Kong Country 3, w/ Manual, Boxed
 045496830021AB  # SNES F Zero, w/ Manual, Boxed
 013388130108AB  # SNES Goof Troop, w/ Manual, Boxed
 045496830540AB  # SNES Kirby's Fun Pack, w/ Manual, Boxed
