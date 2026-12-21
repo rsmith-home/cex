@@ -20,6 +20,7 @@
 5030917024146  # PC Doom Collector's Edition
 5030917024399  # PC Doom 3
 5030930020927  # PC Dungeon Keeper 2
+3348542192638  # PC Evil Genius
 5016488113960  # PC Fallout Collection
 3348542059245  # PC Gabriel Knight 3
 3348542180338  # PC Half Life 2
@@ -32,11 +33,13 @@
 3348542164581  # PC No One Lives Forever 2
 5017783556025  # PC Quake II- Xplosiv Range
 5030917032370  # PC Quake 4
+5032921018340  # PC Republic, The Revolution
 5030917014840  # PC Return to Castle Wolfenstein
 5030917022296  # PC Return to Castle Wolfenstein: Extended
 5016488115612  # PC Rome Total War Anthology
 4014092002428  # PC Settlers IV 
 5017783556803  # PC Star Trek Voyager: Elite Force
+5032921013543  # PC Startopia
 5030930010591  # PC Theme Hospital
 5030917023309  # PC Vampire the Masquerade - Bloodlines
 4005209046367  # PC Warhammer 40K Fire Warrior
