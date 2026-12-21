@@ -15,19 +15,24 @@
 5032921003636  # PC Commandos: Behind Enemy Lines
 5032921013659  # PC Commandos 2
 5032921019675  # PC Commandos 3: Destination Berlin
+023272108182   # PC Curse Of Monkey Island
 4005209081962  # PC Dawn Of War - Dark Crusade
 4005209104647  # PC Dawn Of War Soulstorm
 5030917024146  # PC Doom Collector's Edition
 5030917024399  # PC Doom 3
 5030930020927  # PC Dungeon Keeper 2
+023272998639   # PC Escape From Monkey Island
 3348542192638  # PC Evil Genius
 5016488113960  # PC Fallout Collection
+023272107185   # PC Full Throttle
 3348542059245  # PC Gabriel Knight 3
+023272109189   # PC Grim Fandango
 3348542180338  # PC Half Life 2
 5037999003861  # PC Homeworld
 8715686005134  # PC Lemmings For Windows
 5030930047863  # PC LOTR: Battle for Middle Earth II/2 (SN) Offline
 5030930050368  # PC LOTR, Battle for Middle Earth 2 CE (SN)
+023272998080   # PC Monkey Island Bounty Pack
 3546430026915  # PC Neverwinter Nights
 5030930024000  # PC No One Lives Forever
 3348542164581  # PC No One Lives Forever 2
@@ -40,6 +45,8 @@
 4014092002428  # PC Settlers IV 
 5017783556803  # PC Star Trek Voyager: Elite Force
 5032921013543  # PC Startopia
+5060199420541  # PC Tales of Monkey Island, PE
+023272900182   # PC The Dig
 5030930010591  # PC Theme Hospital
 5030917023309  # PC Vampire the Masquerade - Bloodlines
 4005209046367  # PC Warhammer 40K Fire Warrior
