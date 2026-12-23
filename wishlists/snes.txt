@@ -32,7 +32,6 @@
 083717150022AB  # SNES Legend of the Mystical Ninja, w/ Manual, Boxed
 045496830076AB  # SNES Legend of Zelda, The: A Link to the Past, w/ Manual, Boxed
 045496330033AB  # SNES Lost Vikings, w/ Manual, Boxed
-083717145073AB  # SNES Pop 'N TwinBee, w/ Manual, Boxed
 083717110071AB  # SNES Pop 'N TwinBee Rainbow Bell Adventures, w/ Manual, Boxed
 5026102020062AB  # SNES Rock N Roll Racing, w/ Manual, Boxed
 9315973020001AB  # SNES Shadowrun, w/ Manual, Boxed

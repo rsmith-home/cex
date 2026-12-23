@@ -9,8 +9,6 @@
 5030930047757  # PC Black & White 2
 5030917022098  # PC Call of Duty
 5030917025716  # PC Call of Duty - Deluxe Edition 
-5026555039048  # PC Civilization IV 
-5026555052955  # PC Civilization IV Complete
 5030930055400  # PC C&C 3: Tiberium Wars
 5032921003636  # PC Commandos: Behind Enemy Lines
 5032921013659  # PC Commandos 2
@@ -27,6 +25,7 @@
 023272107185   # PC Full Throttle
 3348542059245  # PC Gabriel Knight 3
 023272109189   # PC Grim Fandango
+3348542193833  # PC Half Life (SN)
 3348542180338  # PC Half Life 2
 5037999003861  # PC Homeworld
 8715686005134  # PC Lemmings For Windows
